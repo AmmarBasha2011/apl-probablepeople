@@ -1,20 +1,20 @@
 {
-  "name": "probablepeople",
-  "package": "probablepeople",
-  "version": "1.0.0",
-  "title": "مكتبة probablepeople — مكتبة probablepeople للغة APL للغة APL",
-  "description": "مكتبة probablepeople للغة APL. كلمات عربية للغة APL تلف حزمة probablepeople.",
-  "entry": "probablepeople_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "probablepeople"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "probablepeople"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-probablepeople"
+ "name": "probablepeople",
+ "package": "probablepeople",
+ "version": "1.0.0",
+ "title": "مكتبة probablepeople للغة APL",
+ "description": "مكتبة probablepeople للغة APL. كلمات عربية للغة APL تلف حزمة probablepeople.",
+ "entry": "probablepeople_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "probablepeople"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "probablepeople"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-probablepeople"
 }
