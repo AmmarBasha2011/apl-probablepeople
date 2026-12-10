@@ -3,7 +3,7 @@
  "package": "probablepeople",
  "version": "1.0.0",
  "title": "مكتبة probablepeople للغة APL",
- "description": "مكتبة probablepeople للغة APL. كلمات عربية للغة APL تلف حزمة probablepeople.",
+ "description": "تحليل الأسماء والشركات بأسماء عربية: التقطيع والوسوم والاحتمالات.",
  "entry": "probablepeople_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
